@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="glass">
+      <stop stop-color="#81072c"/><stop offset=".12" stop-color="#ed103e"/>
+      <stop offset=".21" stop-color="#ff667b"/><stop offset=".29" stop-color="#ff234b"/>
+      <stop offset=".75" stop-color="#d30b33"/><stop offset="1" stop-color="#76011c"/>
+    </linearGradient>
+    <linearGradient id="cap">
+      <stop stop-color="#1d0a1c"/><stop offset=".28" stop-color="#684253"/><stop offset=".35" stop-color="#381222"/><stop offset="1" stop-color="#180916"/>
+    </linearGradient>
+    <g id="bottle">
+      <rect x="-43" y="-200" width="86" height="185" rx="9" fill="url(#cap)"/>
+      <rect x="-40" y="-15" width="80" height="20" fill="#bd0738"/>
+      <rect x="-94" width="188" height="198" rx="38" fill="url(#glass)" stroke="#fff5f2" stroke-width="6"/>
+      <path d="M-74 112V44Q-74 20-54 20M-60 178H58" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8" opacity=".6"/>
+      <path d="M0 134C-104 58-20 37 0 78C20 37 104 58 0 134" fill="#ffdae6"/>
+    </g>
+  </defs>
+  <circle cx="320" cy="320" r="318" fill="#ffafc7"/>
+  <path d="M61 411C140 661 581 507 569 306S332 81 189 249" fill="none" stroke="#d91247" stroke-width="56" stroke-linecap="round"/>
+  <use href="#bottle" transform="translate(200 319) rotate(-27) scale(.92)"/>
+  <use href="#bottle" transform="translate(419 304) rotate(19) scale(1.23)"/>
+  <path fill="#fff7df" d="M307 26q0 88 74 88-74 0-74 88 0-88-74-88 74 0 74-88M521 398q0 71 61 71-61 0-61 71 0-71-61-71 61 0 61-71"/>
+</svg>
